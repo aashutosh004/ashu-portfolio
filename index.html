@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ashutosh Sharma | AI/ML & Full-Stack Developer Portfolio</title>
+    <meta name="description" content="Portfolio of Ashutosh Sharma, AI/ML & Full-Stack Developer. Architecting Generative AI agents, RAG pipelines, and scalable cloud applications. Analyst at KPMG India.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="dark-theme">
+    <!-- Background Elements for Premium Glassmorphic Effects -->
+    <div class="blob-container">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav id="navbar" class="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="logo">
+                <span class="logo-accent">&lt;</span>Ashutosh<span class="logo-accent"> /&gt;</span>
+            </a>
+            <div class="nav-links-container">
+                <ul class="nav-links">
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#experience" class="nav-link">Experience</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#achievements" class="nav-link">Honors</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </div>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Theme">
+                    <i data-lucide="sun" class="sun-icon"></i>
+                    <i data-lucide="moon" class="moon-icon"></i>
+                </button>
+                <button class="mobile-nav-toggle" aria-label="Toggle Menu">
+                    <i data-lucide="menu" class="open-icon"></i>
+                    <i data-lucide="x" class="close-icon"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <div class="badge">
+                        <span class="badge-dot"></span>
+                        <span>Open to Opportunities</span>
+                    </div>
+                    <h1 class="hero-title">
+                        Hi, I'm <span class="highlight-gradient">Ashutosh Sharma</span>
+                    </h1>
+                    <h2 class="hero-subtitle">
+                        I am a <span id="typing-text"></span><span class="cursor">|</span>
+                    </h2>
+                    <p class="hero-description">
+                        Analyst at <strong>KPMG India</strong>, specializing in architecting production-grade Generative AI agents, scalable RAG pipelines, and full-stack cloud solutions.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary">
+                            <span>View Projects</span>
+                            <i data-lucide="arrow-right"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            <span>Get in Touch</span>
+                        </a>
+                    </div>
+                    <div class="hero-socials">
+                        <a href="https://www.linkedin.com/in/ashutosh-sharma-443710253" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="LinkedIn">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-linkedin"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect width="4" height="12" x="2" y="9"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                        </a>
+                        <a href="https://github.com/aashutosh004" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="GitHub">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg>
+                        </a>
+                        <a href="mailto:ashu.sharma1909@gmail.com" class="social-icon-link" aria-label="Email">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
+                        </a>
+                        <a href="https://www.instagram.com/09_ashu_04/" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="Instagram">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-instagram"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="profile-card-wrapper">
+                        <div class="profile-card">
+                            <div class="profile-img-container">
+                                <!-- Profile pic placeholder (a high-end CSS illustration/avatar) which will be replaced by user's photo -->
+                                <div class="profile-img-placeholder">
+                                    <div class="avatar-gradient"></div>
+                                    <i data-lucide="user" class="placeholder-icon"></i>
+                                </div>
+                                <img id="profile-img" src="" alt="Ashutosh Sharma" class="profile-img hidden">
+                            </div>
+                            <div class="profile-info">
+                                <h3 class="profile-name">Ashutosh Sharma</h3>
+                                <p class="profile-role">AI/ML & Full-Stack Developer</p>
+                                <p class="profile-company"><i data-lucide="briefcase"></i> Analyst @ KPMG India</p>
+                                <p class="profile-location"><i data-lucide="map-pin"></i> Gurugram, India</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <a href="#about" class="scroll-indicator" aria-label="Scroll to About Section">
+                <i data-lucide="chevron-down"></i>
+            </a>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Get to Know Me</span>
+                    <h2 class="section-title">About Me</h2>
+                    <div class="section-underline"></div>
+                </div>
+                <div class="about-grid">
+                    <div class="about-text">
+                        <p class="paragraph-lead">
+                            I am a motivated AI/ML enthusiast and full-stack developer with a strong drive to design intelligent systems, build scalable architectures, and deliver impactful cloud-based solutions.
+                        </p>
+                        <p>
+                            Currently working as an <strong>Analyst at KPMG India</strong>, I drive AI innovation in capital markets by architecting production-level Generative AI agents and scalable RAG pipelines using AWS Bedrock, LangChain, and serverless architectures. My passion lies in building practical AI solutions that automate complex tasks, optimize retrieval, and refine systems decision-making.
+                        </p>
+                        <p>
+                            I hold a B.Tech in Computer Science and Engineering with a specialization in Artificial Intelligence and Machine Learning from <strong>Dronacharya College of Engineering</strong> (CGPA: 8.21/10).
+                        </p>
+                        <div class="about-stats-grid">
+                            <div class="stat-card">
+                                <div class="stat-num">8.21</div>
+                                <div class="stat-label">B.Tech CGPA</div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-num">4+</div>
+                                <div class="stat-label">Industry Internships & Roles</div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-num">5+</div>
+                                <div class="stat-label">Hackathon Finals & Wins</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-education-card">
+                        <div class="glass-card education-card">
+                            <h3 class="card-title-with-icon">
+                                <i data-lucide="graduation-cap"></i> Education Journey
+                            </h3>
+                            <div class="timeline">
+                                <div class="timeline-item">
+                                    <div class="timeline-dot"></div>
+                                    <div class="timeline-content">
+                                        <span class="timeline-date">2022 - 2026</span>
+                                        <h4>B.Tech in CSE (AI & ML)</h4>
+                                        <p class="timeline-org">Dronacharya College of Engineering, Gurugram</p>
+                                        <p class="timeline-detail">CGPA: 8.21 / 10</p>
+                                    </div>
+                                </div>
+                                <div class="timeline-item">
+                                    <div class="timeline-dot"></div>
+                                    <div class="timeline-content">
+                                        <span class="timeline-date">2020 - 2022</span>
+                                        <h4>Class XII (Science - Non Medical)</h4>
+                                        <p class="timeline-org">M.C.L Saraswati Bal Mandir Sr. Sec. School, New Delhi</p>
+                                        <p class="timeline-detail">Percentage: 87.4%</p>
+                                    </div>
+                                </div>
+                                <div class="timeline-item">
+                                    <div class="timeline-dot"></div>
+                                    <div class="timeline-content">
+                                        <span class="timeline-date">2020</span>
+                                        <h4>Class X</h4>
+                                        <p class="timeline-org">M.C.L Saraswati Bal Mandir Sr. Sec. School, New Delhi</p>
+                                        <p class="timeline-detail">Percentage: 86.4%</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">What I Do Best</span>
+                    <h2 class="section-title">Technical Skills</h2>
+                    <div class="section-underline"></div>
+                </div>
+                <div class="skills-grid">
+                    <!-- Skill Category: AI & ML -->
+                    <div class="glass-card skill-category-card">
+                        <div class="skill-category-header">
+                            <div class="skill-icon-wrapper ml-bg">
+                                <i data-lucide="brain"></i>
+                            </div>
+                            <h3>AI & Machine Learning</h3>
+                        </div>
+                        <div class="skills-tags">
+                            <span class="skill-tag">GenAI Agents</span>
+                            <span class="skill-tag">RAG Pipelines</span>
+                            <span class="skill-tag">LangChain</span>
+                            <span class="skill-tag">LangGraph</span>
+                            <span class="skill-tag">Deep Learning</span>
+                            <span class="skill-tag">NLP</span>
+                            <span class="skill-tag">Machine Learning</span>
+                        </div>
+                    </div>
+
+                    <!-- Skill Category: Cloud & DevOps -->
+                    <div class="glass-card skill-category-card">
+                        <div class="skill-category-header">
+                            <div class="skill-icon-wrapper cloud-bg">
+                                <i data-lucide="cloud"></i>
+                            </div>
+                            <h3>Cloud & DevOps</h3>
+                        </div>
+                        <div class="skills-tags">
+                            <span class="skill-tag">AWS Bedrock</span>
+                            <span class="skill-tag">GCP (Google Cloud)</span>
+                            <span class="skill-tag">Serverless Architecture</span>
+                            <span class="skill-tag">Docker</span>
+                            <span class="skill-tag">Git & GitHub</span>
+                        </div>
+                    </div>
+
+                    <!-- Skill Category: Web Development -->
+                    <div class="glass-card skill-category-card">
+                        <div class="skill-category-header">
+                            <div class="skill-icon-wrapper web-bg">
+                                <i data-lucide="code-2"></i>
+                            </div>
+                            <h3>Web Development</h3>
+                        </div>
+                        <div class="skills-tags">
+                            <span class="skill-tag">FastAPI</span>
+                            <span class="skill-tag">React</span>
+                            <span class="skill-tag">Flask</span>
+                            <span class="skill-tag">HTML5</span>
+                            <span class="skill-tag">CSS3 / Vanilla CSS</span>
+                        </div>
+                    </div>
+
+                    <!-- Skill Category: Databases -->
+                    <div class="glass-card skill-category-card">
+                        <div class="skill-category-header">
+                            <div class="skill-icon-wrapper db-bg">
+                                <i data-lucide="database"></i>
+                            </div>
+                            <h3>Databases</h3>
+                        </div>
+                        <div class="skills-tags">
+                            <span class="skill-tag">PostgreSQL</span>
+                            <span class="skill-tag">Vector Databases</span>
+                            <span class="skill-tag">MongoDB</span>
+                            <span class="skill-tag">MySQL</span>
+                        </div>
+                    </div>
+
+                    <!-- Skill Category: Languages -->
+                    <div class="glass-card skill-category-card">
+                        <div class="skill-category-header">
+                            <div class="skill-icon-wrapper lang-bg">
+                                <i data-lucide="terminal"></i>
+                            </div>
+                            <h3>Languages & Tools</h3>
+                        </div>
+                        <div class="skills-tags">
+                            <span class="skill-tag">Python</span>
+                            <span class="skill-tag">Java</span>
+                            <span class="skill-tag">R Programming</span>
+                            <span class="skill-tag">Excel</span>
+                            <span class="skill-tag">PowerPoint</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="experience-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Work History</span>
+                    <h2 class="section-title">Professional Experience</h2>
+                    <div class="section-underline"></div>
+                </div>
+                <div class="experience-timeline">
+                    <!-- Exp Item 1: Analyst at KPMG -->
+                    <div class="experience-card-wrapper">
+                        <div class="experience-marker">
+                            <div class="marker-dot"></div>
+                            <div class="marker-line"></div>
+                        </div>
+                        <div class="glass-card experience-card">
+                            <div class="exp-header">
+                                <div class="exp-role-title">
+                                    <h3>Analyst – Capital Markets (TE-FS)</h3>
+                                    <span class="company-badge">KPMG India</span>
+                                </div>
+                                <span class="exp-duration"><i data-lucide="calendar"></i> May 2026 - Present</span>
+                            </div>
+                            <p class="exp-location"><i data-lucide="map-pin"></i> Gurugram, Haryana, India · On-site</p>
+                            <ul class="exp-details">
+                                <li>Driving AI innovation in capital markets by architecting production-level Generative AI agents and scalable RAG pipelines.</li>
+                                <li>Leveraging AWS Bedrock, LangChain, and serverless architectures to process and structure complex unstructured financial data.</li>
+                                <li>Designing secure, production-grade AI automation solutions from the ground up to solve real-world industry challenges.</li>
+                            </ul>
+                            <div class="exp-skills-used">
+                                <span class="exp-skill-badge">Generative AI Agents</span>
+                                <span class="exp-skill-badge">AWS Bedrock</span>
+                                <span class="exp-skill-badge">LangChain</span>
+                                <span class="exp-skill-badge">RAG</span>
+                                <span class="exp-skill-badge">Serverless</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Exp Item 2: Intern at KPMG -->
+                    <div class="experience-card-wrapper">
+                        <div class="experience-marker">
+                            <div class="marker-dot"></div>
+                            <div class="marker-line"></div>
+                        </div>
+                        <div class="glass-card experience-card">
+                            <div class="exp-header">
+                                <div class="exp-role-title">
+                                    <h3>AI & ML Intern (TE-FS)</h3>
+                                    <span class="company-badge">KPMG India</span>
+                                </div>
+                                <span class="exp-duration"><i data-lucide="calendar"></i> Nov 2025 - Apr 2026</span>
+                            </div>
+                            <p class="exp-location"><i data-lucide="map-pin"></i> Gurugram, Haryana, India · On-site</p>
+                            <ul class="exp-details">
+                                <li>Developed a full-stack Portfolio Management System (PMS) featuring an automated 2-Way Reconciliation Module that replaced manual financial workflows by matching Bank, Broker, and Stock entities.</li>
+                                <li>Built the core APIs using FastAPI, integrated React for a responsive frontend, and utilized PostgreSQL for robust database management.</li>
+                                <li>Leveraged Google Cloud Platform (GCP) for secure cloud-native data storage and application management solutions.</li>
+                            </ul>
+                            <div class="exp-skills-used">
+                                <span class="exp-skill-badge">FastAPI</span>
+                                <span class="exp-skill-badge">React</span>
+                                <span class="exp-skill-badge">PostgreSQL</span>
+                                <span class="exp-skill-badge">GCP</span>
+                                <span class="exp-skill-badge">Reconciliation Algorithms</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Exp Item 3: Summer Intern at IGDTUW -->
+                    <div class="experience-card-wrapper">
+                        <div class="experience-marker">
+                            <div class="marker-dot"></div>
+                            <div class="marker-line"></div>
+                        </div>
+                        <div class="glass-card experience-card">
+                            <div class="exp-header">
+                                <div class="exp-role-title">
+                                    <h3>Summer Intern</h3>
+                                    <span class="company-badge">IGDTUW, New Delhi</span>
+                                </div>
+                                <span class="exp-duration"><i data-lucide="calendar"></i> Jun 2024 - Aug 2024</span>
+                            </div>
+                            <p class="exp-location"><i data-lucide="map-pin"></i> New Delhi, India · Hybrid</p>
+                            <ul class="exp-details">
+                                <li>Gained deep practical knowledge in Computer Vision and Deep Learning architectures.</li>
+                                <li>Applied advanced techniques in TensorFlow, scikit-learn, and OpenCV to complete real-world computer vision projects.</li>
+                            </ul>
+                            <div class="exp-skills-used">
+                                <span class="exp-skill-badge">TensorFlow</span>
+                                <span class="exp-skill-badge">OpenCV</span>
+                                <span class="exp-skill-badge">Scikit-Learn</span>
+                                <span class="exp-skill-badge">Computer Vision</span>
+                                <span class="exp-skill-badge">Deep Learning</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Exp Item 4: Coordinator RIS -->
+                    <div class="experience-card-wrapper">
+                        <div class="experience-marker">
+                            <div class="marker-dot"></div>
+                        </div>
+                        <div class="glass-card experience-card">
+                            <div class="exp-header">
+                                <div class="exp-role-title">
+                                    <h3>Coordinator | G-20 University Connect</h3>
+                                    <span class="company-badge">Research and Information System for Developing Countries (RIS)</span>
+                                </div>
+                                <span class="exp-duration"><i data-lucide="calendar"></i> Sep 2023 (1 Month)</span>
+                            </div>
+                            <p class="exp-location"><i data-lucide="map-pin"></i> Delhi, India · On-site</p>
+                            <ul class="exp-details">
+                                <li>Coordinated event logistics, communication, and operations during the high-profile G-20 University Connect conference.</li>
+                                <li>Managed stakeholder engagement, showcasing top-tier communication, presentation, and team coordination capabilities.</li>
+                            </ul>
+                            <div class="exp-skills-used">
+                                <span class="exp-skill-badge">Communication</span>
+                                <span class="exp-skill-badge">Event Management</span>
+                                <span class="exp-skill-badge">Stakeholder Relations</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">My Creative Space</span>
+                    <h2 class="section-title">Featured Projects</h2>
+                    <div class="section-underline"></div>
+                </div>
+                <div class="projects-grid">
+                    <!-- Project 1: Pravah 2 -->
+                    <div class="glass-card project-card">
+                        <div class="project-img-wrapper">
+                            <div class="project-img-overlay">
+                                <div class="project-links">
+                                    <a href="#" class="project-link-icon" aria-label="Live Demo"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-external-link"><path d="M15 3h6v6"></path><path d="M10 14 21 3"></path><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path></svg></a>
+                                    <a href="https://github.com/aashutosh004" target="_blank" rel="noopener noreferrer" class="project-link-icon" aria-label="Source Code"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg></a>
+                                </div>
+                            </div>
+                            <div class="project-placeholder-visual pravah-visual">
+                                <i data-lucide="trees" class="proj-icon"></i>
+                                <span class="proj-visual-text">Pravah 2</span>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span class="proj-tag">AI-Driven Tracking</span>
+                                <span class="proj-tag">Gap Analysis</span>
+                                <span class="proj-tag">Python</span>
+                            </div>
+                            <h3 class="project-title">Pravah 2 (Forest & Wildlife Monitoring)</h3>
+                            <p class="project-desc">
+                                Developed an intelligent AI-driven monitoring system for tracking forests and wildlife. Leveraged gap analysis algorithms to extract data-driven insights that help optimize stakeholder workflows and inform state-level conservation policy planning.
+                            </p>
+                            <div class="project-action-footer">
+                                <span class="project-status"><span class="status-dot"></span> Live Demo Available</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: Audio Classifier -->
+                    <div class="glass-card project-card">
+                        <div class="project-img-wrapper">
+                            <div class="project-img-overlay">
+                                <div class="project-links">
+                                    <a href="https://github.com/aashutosh004" target="_blank" rel="noopener noreferrer" class="project-link-icon" aria-label="Source Code"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg></a>
+                                </div>
+                            </div>
+                            <div class="project-placeholder-visual audio-visual">
+                                <i data-lucide="music-4" class="proj-icon"></i>
+                                <span class="proj-visual-text">Audio Classifier</span>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span class="proj-tag">Deep Learning</span>
+                                <span class="proj-tag">RNN / LSTM</span>
+                                <span class="proj-tag">Librosa</span>
+                                <span class="proj-tag">MFCC</span>
+                            </div>
+                            <h3 class="project-title">Fake or Real Audio Classifier</h3>
+                            <p class="project-desc">
+                                Created an advanced deep learning model capable of distinguishing between real and synthetic/deepfake audio. Extracted MFCC (Mel-Frequency Cepstral Coefficients) features using Librosa and built the classification pipeline with Recurrent Neural Networks (RNNs) and LSTMs.
+                            </p>
+                            <div class="project-action-footer">
+                                <span class="project-status-secondary"><i data-lucide="shield-check"></i> Deepfake Security</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Achievements & Certifications Section -->
+        <section id="achievements" class="achievements-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Milestones</span>
+                    <h2 class="section-title">Honors & Certifications</h2>
+                    <div class="section-underline"></div>
+                </div>
+                <div class="achievements-grid">
+                    <!-- Achievements Card -->
+                    <div class="glass-card achievements-card">
+                        <h3 class="card-title-with-icon">
+                            <i data-lucide="trophy"></i> Key Achievements & Hackathons
+                        </h3>
+                        <ul class="achievements-list">
+                            <li>
+                                <div class="ach-badge-icon"><i data-lucide="award"></i></div>
+                                <div class="ach-content">
+                                    <h4>Finalist – IDE Bootcamp by AICTE</h4>
+                                    <p>Selected as a finalist in the prestigious IDE Bootcamp (Edition 2, Phase 2) hosted at IIT Jammu.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="ach-badge-icon"><i data-lucide="sparkles"></i></div>
+                                <div class="ach-content">
+                                    <h4>Finalist – i21 Innovation Challenge, IIT Madras</h4>
+                                    <p>Currently competing as an ongoing finalist in the IIT Madras i21 Innovation Challenge.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="ach-badge-icon"><i data-lucide="zap"></i></div>
+                                <div class="ach-content">
+                                    <h4>Ranked Top-20 – DCE ACM Hackathon</h4>
+                                    <p>Placed in the Top 20 at the Dronacharya College of Engineering ACM Hackathon.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="ach-badge-icon"><i data-lucide="medal"></i></div>
+                                <div class="ach-content">
+                                    <h4>Top-15 Position – KR Mangalam University Hackathon</h4>
+                                    <p>Achieved a top 15 placement in the KRMU 3.0 Hackathon.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="ach-badge-icon"><i data-lucide="users"></i></div>
+                                <div class="ach-content">
+                                    <h4>Coordinator – G-20 University Connect 2023</h4>
+                                    <p>Chosen as a coordinator for G-20 University Connect event in collaboration with RIS.</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Certifications Card -->
+                    <div class="glass-card certs-card">
+                        <h3 class="card-title-with-icon">
+                            <i data-lucide="check-square"></i> Professional Certifications
+                        </h3>
+                        <div class="certs-grid">
+                            <div class="cert-item">
+                                <div class="cert-icon"><i data-lucide="award"></i></div>
+                                <div class="cert-info">
+                                    <h4>Supervised Machine Learning</h4>
+                                    <p class="cert-provider">Coursera (Stanford University)</p>
+                                    <p class="cert-detail">Focus on Regression and Classification algorithms.</p>
+                                </div>
+                            </div>
+                            <div class="cert-item">
+                                <div class="cert-icon"><i data-lucide="award"></i></div>
+                                <div class="cert-info">
+                                    <h4>MongoDB Python Developer Path</h4>
+                                    <p class="cert-provider">MongoDB University</p>
+                                    <p class="cert-detail">Database schemas, pipeline aggregations, and Python connectivity.</p>
+                                </div>
+                            </div>
+                            <div class="cert-item">
+                                <div class="cert-icon"><i data-lucide="award"></i></div>
+                                <div class="cert-info">
+                                    <h4>Cloud Computing</h4>
+                                    <p class="cert-provider">IIT Kharagpur (NPTEL)</p>
+                                    <p class="cert-detail">Distributed systems, cloud virtualization, and deployment models.</p>
+                                </div>
+                            </div>
+                            <div class="cert-item">
+                                <div class="cert-icon"><i data-lucide="award"></i></div>
+                                <div class="cert-info">
+                                    <h4>C for Everyone: Programming Fundamentals</h4>
+                                    <p class="cert-provider">Coursera</p>
+                                    <p class="cert-detail">Core coding concepts, memory allocation, and algorithms.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Let's Connect</span>
+                    <h2 class="section-title">Get In Touch</h2>
+                    <div class="section-underline"></div>
+                </div>
+                <div class="contact-grid">
+                    <div class="contact-info-panel">
+                        <h3 class="contact-title">Let's talk about your next project!</h3>
+                        <p class="contact-p">
+                            Have an interesting project, collaboration opportunity, or position open? Feel free to reach out. I am always happy to discuss AI/ML development, RAG pipelines, or full-stack engineering.
+                        </p>
+                        <div class="contact-methods">
+                            <div class="contact-method-item">
+                                <div class="c-method-icon"><i data-lucide="mail"></i></div>
+                                <div class="c-method-content">
+                                    <span>Email Me</span>
+                                    <a href="mailto:ashu.sharma1909@gmail.com" class="c-method-link">ashu.sharma1909@gmail.com</a>
+                                </div>
+                            </div>
+                            <div class="contact-method-item">
+                                <div class="c-method-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-instagram"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line></svg>
+                                </div>
+                                <div class="c-method-content">
+                                    <span>Instagram Profile</span>
+                                    <a href="https://www.instagram.com/09_ashu_04/" target="_blank" rel="noopener noreferrer" class="c-method-link">@09_ashu_04</a>
+                                </div>
+                            </div>
+                            <div class="contact-method-item">
+                                <div class="c-method-icon"><i data-lucide="map-pin"></i></div>
+                                <div class="c-method-content">
+                                    <span>Location</span>
+                                    <span class="c-method-text">New Delhi & Gurugram, India</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="contact-socials-row">
+                            <a href="https://www.linkedin.com/in/ashutosh-sharma-443710253" target="_blank" rel="noopener noreferrer" class="social-circle" aria-label="LinkedIn">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-linkedin"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect width="4" height="12" x="2" y="9"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                            </a>
+                            <a href="https://github.com/aashutosh004" target="_blank" rel="noopener noreferrer" class="social-circle" aria-label="GitHub">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg>
+                            </a>
+                            <a href="https://www.instagram.com/09_ashu_04/" target="_blank" rel="noopener noreferrer" class="social-circle" aria-label="Instagram">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-instagram"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line></svg>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="glass-card contact-form-wrapper">
+                        <form id="contact-form" class="contact-form">
+                            <div class="form-group">
+                                <label for="name">Your Name</label>
+                                <input type="text" id="name" name="name" placeholder="John Doe" required>
+                                <span class="error-msg" id="name-error"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                                <span class="error-msg" id="email-error"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">Subject</label>
+                                <input type="text" id="subject" name="subject" placeholder="Project Collaboration" required>
+                                <span class="error-msg" id="subject-error"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" name="message" rows="5" placeholder="Tell me about your project or inquiry..." required></textarea>
+                                <span class="error-msg" id="message-error"></span>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-submit">
+                                <span>Send Message</span>
+                                <i data-lucide="send"></i>
+                            </button>
+                            <div class="form-status" id="form-status"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <p class="copyright">&copy; 2026 Ashutosh Sharma. All Rights Reserved.</p>
+            <p class="footer-design">
+                <span>Designed & Built by Ashutosh</span>
+                <span class="footer-divider">|</span>
+                <button id="surprise-btn" class="surprise-btn">
+                    <span>Fueled by</span>
+                    <span id="surprise-emoji" class="surprise-emoji">☕</span>
+                    <span id="surprise-text" class="surprise-text">Caffeine</span>
+                </button>
+            </p>
+        </div>
+    </footer>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+</html>
